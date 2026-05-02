@@ -1,0 +1,164 @@
+.projects {
+  padding: 100px 0;
+  background: var(--bg-light);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.project-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.8s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color) 0%, var(--accent-color) 100%);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-icon {
+  font-size: 40px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.project-description {
+  color: var(--text-dark);
+  opacity: 0.7;
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.tech-badge {
+  background: rgba(31, 58, 147, 0.1);
+  color: var(--primary-color);
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tech-badge:hover {
+  background: var(--primary-color);
+  color: white;
+}
+
+.project-impact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color);
+  color: var(--secondary-color);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-impact i {
+  color: #ffc107;
+  font-size: 16px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.hackathon-section {
+  background: linear-gradient(135deg, var(--primary-color) 0%, #0f2159 100%);
+  padding: 50px;
+  border-radius: 12px;
+  color: white;
+  animation: fadeInUp 0.8s ease-out;
+  box-shadow: var(--shadow-lg);
+}
+
+.hackathon-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.hackathon-icon {
+  font-size: 60px;
+  color: var(--secondary-color);
+  animation: float 3s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+.hackathon-text h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.hackathon-text p {
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 60px 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 30px;
+  }
+
+  .hackathon-section {
+    padding: 40px 20px;
+  }
+
+  .hackathon-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hackathon-icon {
+    font-size: 50px;
+  }
+
+  .hackathon-text h3 {
+    font-size: 22px;
+  }
+}
