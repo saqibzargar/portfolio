@@ -51,6 +51,22 @@ const Contact = () => {
                 <p>+91 9906138257</p>
               </div>
             </div>
+            <div className="info-card">
+              <div className="info-icon">
+                <i className="fab fa-whatsapp"></i>
+              </div>
+              <div className="info-text">
+                <h4>WhatsApp</h4>
+                <a
+                  href="https://wa.me/919906138257"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="whatsapp-link"
+                >
+                  +91 9906138257
+                </a>
+              </div>
+            </div>
 
             <div className="info-card">
               <div className="info-icon">
