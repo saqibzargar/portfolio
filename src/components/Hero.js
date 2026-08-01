@@ -3,9 +3,10 @@ import '../styles/hero.css';
 
 const Hero = () => {
   const downloadResume = () => {
-    alert('Resume download link would go here'); const link = document.createElement('a');
+    // alert('Resume download link would go here');
+    const link = document.createElement('a');
     link.href = '/files/resume.pdf';
-    link.download = 'resume.pdf'; // custom name
+    link.download = 'saqib javid resume.pdf'; // custom name
     link.click();
   };
 
